@@ -1,0 +1,344 @@
+/* ============================================
+   assets/css/responsive.css
+   Master 6-Tier Device Responsive System
+   
+   Breakpoints:
+   1. Large Desktop : 1536px+
+   2. Desktop       : 1280px – 1535px
+   3. Laptop        : 1024px – 1279px
+   4. Tablet        : 768px  – 1023px
+   5. Mobile        : 480px  – 767px
+   6. Mobile Small  : < 480px
+   ============================================ */
+
+/* ── Container Base ── */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   1. LARGE DESKTOP (1536px+)
+   ───────────────────────────────────────────────────────────── */
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1440px !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr !important;
+    gap: 48px !important;
+  }
+
+  .offices-grid, .office-cards {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 24px !important;
+  }
+
+  .contact-intro .offices-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .people-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 28px !important;
+  }
+
+  .practice-grid, .practice-cards-responsive-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 24px !important;
+  }
+
+  .insights-grid, .resources-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 28px !important;
+  }
+
+  .news-grid {
+    grid-template-columns: 1.6fr 1fr 1fr !important;
+    gap: 28px !important;
+  }
+
+  .page-hero h1 {
+    font-size: 3.8rem !important;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   2. DESKTOP (1280px – 1535px)
+   ───────────────────────────────────────────────────────────── */
+@media (min-width: 1280px) and (max-width: 1535px) {
+  .container {
+    max-width: 1240px !important;
+    padding-left: 36px !important;
+    padding-right: 36px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr !important;
+    gap: 36px !important;
+  }
+
+  .offices-grid, .office-cards {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .contact-intro .offices-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+  }
+
+  .people-grid, .insights-grid, .resources-grid, .history-grid, .founders-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 24px !important;
+  }
+
+  .practice-grid, .practice-cards-responsive-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .news-grid {
+    grid-template-columns: 1.6fr 1fr 1fr !important;
+    gap: 24px !important;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   3. LAPTOP (1024px – 1279px)
+   ───────────────────────────────────────────────────────────── */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .container {
+    max-width: 980px !important;
+    padding-left: 32px !important;
+    padding-right: 32px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr !important;
+    gap: 28px !important;
+  }
+
+  .offices-grid, .office-cards {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .people-grid, .insights-grid, .resources-grid, .history-grid, .founders-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .practice-grid, .practice-cards-responsive-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+  }
+
+  .page-hero h1 {
+    font-size: 3rem !important;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   4. TABLET (768px – 1023px)
+   ───────────────────────────────────────────────────────────── */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    max-width: 100% !important;
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 32px !important;
+  }
+
+  .offices-grid, .office-cards {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .people-grid, .insights-grid, .resources-grid, .history-grid, .founders-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .practice-grid, .practice-cards-responsive-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+  }
+
+  .culture-grid, .people-layout, .about-layout, .contact-layout, .spotlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
+  }
+
+  .page-hero h1 {
+    font-size: 2.6rem !important;
+  }
+
+  .theme-switcher-bar {
+    bottom: 16px;
+    right: 16px;
+    padding: 6px 12px;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   5. MOBILE (480px – 767px)
+   ───────────────────────────────────────────────────────────── */
+@media (min-width: 480px) and (max-width: 767px) {
+  .container {
+    max-width: 100% !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 28px !important;
+  }
+
+  .offices-grid, .office-cards,
+  .people-grid, .insights-grid, .resources-grid,
+  .history-grid, .founders-grid, .culture-grid,
+  .practice-grid, .practice-cards-responsive-grid,
+  .sectors-responsive-grid, .news-grid,
+  .people-layout, .about-layout, .contact-layout, .spotlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .page-hero {
+    padding: 50px 0 !important;
+  }
+
+  .page-hero h1 {
+    font-size: 2.2rem !important;
+  }
+
+  .theme-switcher-bar {
+    bottom: 12px;
+    right: 12px;
+    padding: 6px 10px;
+    gap: 6px;
+  }
+
+  .btn-custom-color {
+    font-size: 9px;
+    padding: 3px 8px;
+  }
+
+  #peopleSearch {
+    width: 100% !important;
+  }
+  .filter-tabs {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   6. MOBILE SMALL (< 480px)
+   ───────────────────────────────────────────────────────────── */
+@media (max-width: 479px) {
+  .container {
+    max-width: 100% !important;
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .offices-grid, .office-cards,
+  .people-grid, .insights-grid, .resources-grid,
+  .history-grid, .founders-grid, .culture-grid,
+  .practice-grid, .practice-cards-responsive-grid,
+  .sectors-responsive-grid, .news-grid,
+  .people-layout, .about-layout, .contact-layout, .spotlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  .page-hero {
+    padding: 40px 0 !important;
+  }
+
+  .page-hero h1 {
+    font-size: 1.85rem !important;
+    line-height: 1.25 !important;
+  }
+
+  .page-hero p {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+  }
+
+  .section-title {
+    font-size: 1.65rem !important;
+  }
+
+  .section-tag {
+    font-size: 9.5px !important;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #peopleSearch {
+    width: 100% !important;
+  }
+
+  .filter-tabs {
+    width: 100% !important;
+    flex-wrap: wrap !important;
+  }
+
+  .filter-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 8px 12px !important;
+    font-size: 10.5px !important;
+  }
+
+  .theme-switcher-bar {
+    bottom: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    border-radius: 20px;
+  }
+
+  .theme-label {
+    display: none;
+  }
+
+  .color-picker-panel {
+    right: 8px;
+    bottom: 60px;
+    width: calc(100vw - 16px);
+    max-width: 300px;
+  }
+}

@@ -1,0 +1,65 @@
+/* assets/css/pages/practice-page.css */
+.practice-hero {
+  background-color: var(--navy-deep);
+  padding: 150px 0 80px 0;
+  text-align: center;
+  color: var(--white);
+}
+
+.practice-list-section {
+  padding: var(--section-pad) 0;
+  background-color: var(--cream);
+}
+
+.practice-alphabetical {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.practice-list-item {
+  background-color: var(--white);
+  padding: 20px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--navy);
+  border-left: 3px solid transparent;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+}
+
+.practice-list-item:hover {
+  border-left-color: var(--copper);
+  background-color: var(--white);
+  box-shadow: var(--shadow-sm);
+  color: var(--copper);
+}
+
+.practice-detail-panel {
+  background-color: var(--white);
+  padding: 40px;
+  margin-top: 40px;
+  border-top: 3px solid var(--copper);
+  display: none; /* Shown via JS */
+}
+
+.sector-card {
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+.sector-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--copper-light) !important;
+  background: rgba(197, 155, 39, 0.2) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 992px) {
+  .practice-alphabetical {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .practice-alphabetical {
+    grid-template-columns: 1fr;
+  }
+}

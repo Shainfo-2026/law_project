@@ -1,0 +1,54 @@
+/* assets/css/components/awards.css */
+.awards-strip {
+  background-color: var(--navy-deep);
+  padding: 60px 0;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.award-item {
+  text-align: center;
+  opacity: 0.7;
+  transition: opacity var(--transition-normal);
+}
+
+.award-item:hover {
+  opacity: 1;
+}
+
+.award-item img {
+  max-height: 80px;
+  margin: 0 auto;
+  filter: grayscale(100%) brightness(200%);
+  transition: filter var(--transition-normal);
+}
+
+.award-item:hover img {
+  filter: none;
+}
+
+.award-year {
+  display: block;
+  font-family: var(--font-body);
+  color: var(--copper);
+  font-size: 0.85rem;
+  margin-top: 15px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 992px) {
+  .awards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .awards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

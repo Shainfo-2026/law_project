@@ -1,0 +1,100 @@
+/* ============================================
+   assets/css/variables.css
+   AZB & Partners — Imperial Luxury Color System
+   ============================================ */
+
+:root {
+  /* Default Theme: Royal Emerald & Radiant Gold */
+  --copper: #c59b27;
+  --copper-light: #e5be53;
+  --copper-dark: #967417;
+  --copper-pale: rgba(197, 155, 39, 0.12);
+
+  --navy: #0e2922;
+  --navy-deep: #061713;
+  --navy-light: #16362e;
+
+  --cream: #f5f2ea;
+  --cream-dark: #e8e2d4;
+  --parchment: #eee9dd;
+
+  --charcoal: #1c211f;
+  --text-muted: #4e5754;
+  --text-light: #7c8784;
+  --white: #ffffff;
+
+  /* Compact Luxury Typography Scale */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-classic: 'Cormorant Garamond', 'Playfair Display', serif;
+
+  /* Sleek Spacing System */
+  --section-pad: 76px;
+  --container-max: 1200px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Borders & Shadows */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-sm: 0 2px 10px rgba(0,0,0,0.04);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.08);
+  --shadow-lg: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+/* Theme 1: Sapphire Blue & Gold */
+[data-theme="sapphire"] {
+  --copper: #d4af37;
+  --copper-light: #ecc85e;
+  --copper-dark: #997c1f;
+  --copper-pale: rgba(212, 175, 55, 0.12);
+
+  --navy: #0e1e38;
+  --navy-deep: #060e1d;
+  --navy-light: #172c4e;
+
+  --cream: #f4f3ef;
+  --cream-dark: #e4e2d8;
+  --parchment: #eceae2;
+
+  --charcoal: #1b2028;
+  --text-muted: #525a66;
+}
+
+/* Theme 2: Imperial Burgundy Wine & Antique Gold */
+[data-theme="burgundy"] {
+  --copper: #cfa052;
+  --copper-light: #e8c17e;
+  --copper-dark: #9a722f;
+  --copper-pale: rgba(207, 160, 82, 0.12);
+
+  --navy: #280f19;
+  --navy-deep: #14050b;
+  --navy-light: #381825;
+
+  --cream: #f7f2f4;
+  --cream-dark: #e8dbdf;
+  --parchment: #f0e4e8;
+
+  --charcoal: #261a1e;
+  --text-muted: #5e4c52;
+}
+
+/* Theme 3: Classic Midnight Navy & Copper */
+[data-theme="navy"] {
+  --copper: #b8832a;
+  --copper-light: #d4a84b;
+  --copper-dark: #8b6018;
+  --copper-pale: rgba(184, 131, 42, 0.12);
+
+  --navy: #0d1b2a;
+  --navy-deep: #070d18;
+  --navy-light: #132236;
+
+  --cream: #f7f3ec;
+  --cream-dark: #ebe4d8;
+  --parchment: #f2eee6;
+}

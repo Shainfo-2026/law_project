@@ -1,0 +1,63 @@
+/* assets/css/pages/insights-page.css */
+.insights-hero {
+  background-color: var(--navy-deep);
+  padding: 150px 0 60px 0;
+  text-align: center;
+  color: var(--white);
+}
+
+.insights-filter {
+  background-color: var(--cream);
+  padding: 20px 0;
+  border-bottom: 1px solid var(--cream-dark);
+}
+
+.insights-filter-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.insights-filter-btn {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.insights-filter-btn.active, .insights-filter-btn:hover {
+  color: var(--copper);
+  border-bottom-color: var(--copper);
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: var(--section-pad) 0;
+}
+
+/* Reusing cards.css logic for individual insight items if needed */
+.insight-card {
+  /* specific insight overrides */
+}
+
+@media (max-width: 992px) {
+  .insights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+  .insights-filter-list {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,63 @@
+/* assets/css/components/people-section.css */
+.people-section {
+  padding: var(--section-pad) 0;
+  background-color: var(--parchment);
+}
+
+.people-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.people-image {
+  position: relative;
+}
+
+.people-image img {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+}
+
+.people-content .section-title {
+  margin-bottom: 30px;
+}
+
+.people-stats {
+  display: flex;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.people-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.people-stat .num {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: var(--copper);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.people-stat .label {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 992px) {
+  .people-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  .people-image {
+    order: -1;
+  }
+}

@@ -1,0 +1,227 @@
+/* ============================================
+   UTILITIES — assets/css/utilities.css
+   Includes 3D & Parallax Styles
+   ============================================ */
+
+/* ── Container ── */
+.container {
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+@media (max-width: 768px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+}
+
+/* ── Section spacing ── */
+.section { padding: var(--section-pad) 0; }
+.section--dark { background: var(--navy); }
+.section--deeper, .section--navy { background: var(--navy-deep) !important; color: var(--white); }
+.section--cream { background: var(--cream); }
+.section--parchment { background: var(--parchment); }
+.section--white { background: var(--white); }
+
+.section--navy .section-title,
+.section--deeper .section-title {
+  color: var(--white) !important;
+}
+.section--navy .section-tag,
+.section--deeper .section-tag {
+  color: var(--copper-light) !important;
+}
+
+/* ── Section header ── */
+.section-header { margin-bottom: 56px; }
+.section-header.center { text-align: center; }
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.20em;
+  text-transform: uppercase;
+  color: var(--copper);
+  margin-bottom: 16px;
+}
+.section-tag::before {
+  content: '';
+  display: block;
+  width: 28px;
+  height: 1px;
+  background: var(--copper);
+  flex-shrink: 0;
+}
+.section-header.center .section-tag { justify-content: center; }
+.section-header.center .section-tag::before { display: none; }
+
+/* Dark section tags */
+.section--dark .section-tag,
+.section--deeper .section-tag {
+  color: var(--copper-light);
+}
+.section--dark .section-tag::before,
+.section--deeper .section-tag::before {
+  background: var(--copper-light);
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+.section--dark .section-title,
+.section--deeper .section-title {
+  color: var(--white);
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 560px;
+}
+.section-header.center .section-subtitle { margin: 0 auto; }
+.section--dark .section-subtitle,
+.section--deeper .section-subtitle {
+  color: rgba(255, 255, 255, 0.60);
+}
+
+/* ── 3D Scroll Reveal & Transform ── */
+.reveal, .reveal-3d {
+  opacity: 0;
+  transform: perspective(1000px) rotateX(12deg) translateY(30px) scale(0.98);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.visible, .reveal.visible-3d, .reveal-3d.visible, .reveal-3d.visible-3d {
+  opacity: 1;
+  transform: perspective(1000px) rotateX(0deg) translateY(0) scale(1);
+}
+
+/* ── Floating 3D Elements ── */
+.floating-3d {
+  animation: float3D 6s ease-in-out infinite;
+}
+@keyframes float3D {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1.5deg); }
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 32px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  border-radius: 0;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  transform-style: preserve-3d;
+}
+
+/* Primary (copper fill with 3D Depth) */
+.btn-primary {
+  background: var(--copper);
+  color: var(--white);
+  border-color: var(--copper);
+  box-shadow: 0 4px 14px rgba(184, 131, 42, 0.3);
+}
+.btn-primary:hover {
+  background: var(--copper-dark);
+  border-color: var(--copper-dark);
+  transform: translateY(-3px) translateZ(10px);
+  box-shadow: 0 12px 28px rgba(184, 131, 42, 0.45);
+}
+
+/* Ghost (transparent, copper border) */
+.btn-ghost {
+  background: transparent;
+  color: var(--copper-light);
+  border-color: rgba(184, 131, 42, 0.6);
+}
+.btn-ghost:hover {
+  background: rgba(184, 131, 42, 0.1);
+  border-color: var(--copper-light);
+  color: var(--copper-light);
+  transform: translateY(-3px) translateZ(10px);
+}
+
+/* Outline white (on dark) */
+.btn-outline {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.8);
+  color: var(--white);
+  transform: translateY(-3px) translateZ(10px);
+}
+
+/* Sizes */
+.btn-sm { padding: 9px 22px; font-size: 11px; }
+.btn-lg { padding: 17px 44px; font-size: 13px; }
+.btn-full { width: 100%; }
+
+/* ── Copper divider line ── */
+.copper-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(184, 131, 42, 0.25);
+}
+.copper-line--short {
+  width: 60px;
+  background: var(--copper);
+}
+
+/* ── Grid helpers ── */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+
+@media (max-width: 900px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .grid-4, .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* ── Glassmorphism 3D Card base ── */
+.glass-3d-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), 0 5px 15px rgba(0, 0, 0, 0.03);
+}
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy-deep); }
+::-webkit-scrollbar-thumb { background: var(--copper); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--copper-light); }
+
+/* ── Selection ── */
+::selection { background: var(--copper); color: var(--white); }

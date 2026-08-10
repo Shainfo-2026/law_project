@@ -1,0 +1,84 @@
+/* assets/css/components/practice-grid.css */
+.practice-section {
+  background-color: var(--cream);
+  padding: var(--section-pad) 0;
+}
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px; /* for borders between items */
+  background-color: rgba(0,0,0,0.1);
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.practice-item {
+  background-color: var(--cream);
+  padding: 40px 30px;
+  text-align: center;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+}
+
+.practice-item:hover {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+.practice-icon {
+  font-size: 2.5rem;
+  color: var(--copper);
+  margin-bottom: 20px;
+  transition: transform var(--transition-normal);
+}
+
+.practice-item:hover .practice-icon {
+  transform: scale(1.1);
+}
+
+.practice-title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.practice-item:hover .practice-title {
+  color: var(--white);
+}
+
+.practice-link {
+  opacity: 0;
+  transform: translateY(10px);
+  color: var(--copper);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all var(--transition-normal);
+}
+
+.practice-item:hover .practice-link {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 1200px) {
+  .practice-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 992px) {
+  .practice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .practice-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,45 @@
+/* assets/css/components/spotlight.css */
+.spotlight-section {
+  background-color: var(--navy-deep);
+  color: var(--white);
+  padding: var(--section-pad) 0;
+}
+
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.spotlight-content .section-title {
+  color: var(--white);
+}
+
+.spotlight-image {
+  position: relative;
+}
+
+.spotlight-image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+
+.spotlight-image::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: -20px;
+  bottom: -20px;
+  border: 2px solid var(--copper);
+  z-index: -1;
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 992px) {
+  .spotlight-grid {
+    grid-template-columns: 1fr;
+  }
+}

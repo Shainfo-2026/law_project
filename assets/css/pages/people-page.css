@@ -1,0 +1,120 @@
+/* assets/css/pages/people-page.css */
+.people-hero {
+  background-color: var(--navy-deep);
+  padding: 150px 0 60px 0;
+  text-align: center;
+  color: var(--white);
+}
+
+.people-search-bar {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  position: relative;
+}
+
+.people-search-input {
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 30px;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.people-search-btn {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+.filter-tab {
+  padding: 10px 20px;
+  background-color: transparent;
+  border: 1px solid var(--copper);
+  color: var(--copper);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all var(--transition-fast);
+  border-radius: 30px;
+}
+
+.filter-tab.active, .filter-tab:hover {
+  background-color: var(--copper);
+  color: var(--white);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding-bottom: var(--section-pad);
+}
+
+.team-card {
+  background-color: var(--white);
+  padding: 30px;
+  text-align: center;
+  transition: all var(--transition-normal);
+  border-bottom: 3px solid transparent;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-bottom-color: var(--copper);
+}
+
+.team-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 20px auto;
+  border: 2px solid var(--cream-dark);
+}
+
+.team-name {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--navy);
+  margin-bottom: 5px;
+}
+
+.team-title {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--copper);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 992px) {
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .filter-tabs {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 576px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
